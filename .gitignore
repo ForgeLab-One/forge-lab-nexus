@@ -1,0 +1,11 @@
+.DS_Store
+node_modules
+*.log
+dist
+.output
+.nuxt
+.env.local
+.idea/
+public/assets/fonts
+.data/
+.wrangler
