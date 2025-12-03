@@ -227,7 +227,7 @@ function emitPulse() {
 function startDeceleration() {
   const startSpeed = 3
   const endSpeed = 0.1
-  const duration = 6000
+  const duration = 8000
   const startTime = performance.now()
 
   const easeOutCubic = (t: number) => 1 - (1 - t) ** 3
